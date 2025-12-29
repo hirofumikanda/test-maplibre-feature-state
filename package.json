@@ -1,0 +1,22 @@
+{
+  "name": "test-maplibre-feature-state",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "homepage": "https://hirofumikanda.github.io/test-maplibre-feature-state",
+  "scripts": {
+    "dev": "vite --port 5173 --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist"
+  },
+  "devDependencies": {
+    "gh-pages": "^6.3.0",
+    "vite": "^5.2.0"
+  },
+  "dependencies": {
+    "maplibre-gl": "^4.3.2",
+    "pmtiles": "^4.3.2"
+  }
+}
